@@ -4,6 +4,9 @@ interface Student {
   age: number;
   location: string;
 }
+
+
+
 const student1: Student = { firstName: "Nana", lastName: "Kwame", age: 22, location: "Accra" };
 const student2: Student = { firstName: "Ama", lastName: "Mensah", age: 21, location: "Kumasi" };
 const studentsList: Student[] = [student1, student2];
@@ -30,3 +33,4 @@ studentsList.forEach(student => {
 });
 
 document.body.appendChild(table);
+
